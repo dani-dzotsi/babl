@@ -15,7 +15,7 @@ export interface CrossTabSync {
   close: () => void;
 }
 
-export function createCrossTabSync(channelName = 'babel-docs-sync'): CrossTabSync {
+export function createCrossTabSync(channelName = 'babl-docs-sync'): CrossTabSync {
   const tabId = crypto.randomUUID();
   const hasBroadcastChannel = typeof BroadcastChannel !== 'undefined';
   const channel = hasBroadcastChannel ? new BroadcastChannel(channelName) : null;

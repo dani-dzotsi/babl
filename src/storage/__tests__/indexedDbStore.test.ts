@@ -6,7 +6,7 @@ describe('createIndexedDbStore', () => {
   let dbName: string;
 
   beforeEach(() => {
-    dbName = `babel-test-${crypto.randomUUID()}`;
+    dbName = `babl-test-${crypto.randomUUID()}`;
   });
 
   it('supports create, get, save, list ordering, duplicate, and delete', async () => {

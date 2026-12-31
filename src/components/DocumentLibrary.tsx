@@ -103,7 +103,7 @@ export function DocumentLibrary({
           <span className="brand-mark" aria-hidden="true">
             B
           </span>
-          <span>Babel</span>
+          <span>babl</span>
         </div>
 
         <div className="library-actions">

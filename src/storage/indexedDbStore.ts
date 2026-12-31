@@ -11,7 +11,7 @@ import { StorageError } from '../utils/errors';
 import { logger } from '../utils/logger';
 import type { DocumentStore } from './documentStore';
 
-const DEFAULT_DB_NAME = 'babel-docs';
+const DEFAULT_DB_NAME = 'babl-docs';
 const STORE_NAME = 'documents';
 const DB_VERSION = 1;
 

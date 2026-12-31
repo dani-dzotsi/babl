@@ -17,11 +17,11 @@ function emit(level: LogLevel, message: string, context?: LogContext): void {
   };
 
   if (level === 'error') {
-    console.error('[babel]', entry);
+    console.error('[babl]', entry);
   } else if (level === 'warn') {
-    console.warn('[babel]', entry);
+    console.warn('[babl]', entry);
   } else if (isDev) {
-    console.info('[babel]', entry);
+    console.info('[babl]', entry);
   }
 }
 

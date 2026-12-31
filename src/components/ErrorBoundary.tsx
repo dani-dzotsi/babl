@@ -50,7 +50,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
           <h1>{this.props.fallbackTitle ?? 'Something went wrong'}</h1>
           <p>{this.state.message}</p>
           <button type="button" className="btn btn-primary" onClick={this.handleReset}>
-            {this.props.resetLabel ?? 'Reload Babel'}
+            {this.props.resetLabel ?? 'Reload babl'}
           </button>
         </div>
       </div>

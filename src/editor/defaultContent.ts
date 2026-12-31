@@ -1,6 +1,6 @@
 import type { JSONContent } from '@tiptap/core';
 
-export const WELCOME_DOC_TITLE = 'Welcome to Babel';
+export const WELCOME_DOC_TITLE = 'Welcome to babl';
 
 export const WELCOME_DOC_CONTENT: JSONContent = {
   type: 'doc',
@@ -8,14 +8,14 @@ export const WELCOME_DOC_CONTENT: JSONContent = {
     {
       type: 'heading',
       attrs: { level: 1 },
-      content: [{ type: 'text', text: 'Welcome to Babel' }],
+      content: [{ type: 'text', text: 'Welcome to babl' }],
     },
     {
       type: 'paragraph',
       content: [
         {
           type: 'text',
-          text: 'Babel is a fast, local-first document editor built with production reliability in mind. Your documents are saved automatically inside your browser via IndexedDB, and can be exported anytime as HTML, Markdown, JSON backup, or Print / PDF.',
+          text: 'babl is a fast, local-first document editor built with production reliability in mind. Your documents are saved automatically inside your browser via IndexedDB, and can be exported anytime as HTML, Markdown, JSON backup, or Print / PDF.',
         },
       ],
     },

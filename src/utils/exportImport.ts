@@ -106,7 +106,7 @@ export function exportDocumentAsJson(doc: DocumentRecord): void {
   const serialized = JSON.stringify(doc, null, 2);
   triggerDownload(
     serialized,
-    `${sanitizeFilename(doc.title)}.babel.json`,
+    `${sanitizeFilename(doc.title)}.babl.json`,
     'application/json;charset=utf-8',
   );
 }
@@ -117,7 +117,7 @@ export function parseImportedFile(fileName: string, rawText: string): ParsedImpo
   }
 
   const lower = fileName.toLowerCase();
-  const baseTitle = stripExtension(fileName.replace(/\.babel\.json$/i, '.json'));
+  const baseTitle = stripExtension(fileName.replace(/\.babl\.json$/i, '.json'));
 
   if (lower.endsWith('.json')) {
     let parsed: unknown;

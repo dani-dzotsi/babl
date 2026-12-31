@@ -18,7 +18,7 @@ import { DocumentLibrary } from './components/DocumentLibrary';
 
 const EditorWorkspace = lazy(() => import('./components/EditorWorkspace'));
 
-const THEME_STORAGE_KEY = 'babel-theme';
+const THEME_STORAGE_KEY = 'babl-theme';
 
 function readDocIdFromHash(): string | null {
   const match = window.location.hash.match(/^#\/doc\/([^/]+)$/);
@@ -30,7 +30,7 @@ function readInitialTheme(): 'light' | 'dark' {
   return stored === 'dark' ? 'dark' : 'light';
 }
 
-function BabelShell() {
+function BablShell() {
   const { pushToast } = useToast();
   const store = useMemo(() => createIndexedDbStore(), []);
   const crossTabSync = useMemo(() => createCrossTabSync(), []);
@@ -100,7 +100,7 @@ function BabelShell() {
           }
         }
       } catch (error) {
-        logger.error('Failed to initialize Babel storage', { error });
+        logger.error('Failed to initialize babl storage', { error });
         if (!cancelled) {
           pushToast(
             error instanceof Error ? error.message : 'Failed to initialize browser storage.',
@@ -218,7 +218,7 @@ function BabelShell() {
   }, []);
 
   if (loading) {
-    return <div className="loading-state">Loading Babel…</div>;
+    return <div className="loading-state">Loading babl…</div>;
   }
 
   return (
@@ -267,9 +267,9 @@ function BabelShell() {
 
 export function App() {
   return (
-    <ErrorBoundary fallbackTitle="Babel encountered an unexpected error">
+    <ErrorBoundary fallbackTitle="babl encountered an unexpected error">
       <ToastProvider>
-        <BabelShell />
+        <BablShell />
       </ToastProvider>
     </ErrorBoundary>
   );

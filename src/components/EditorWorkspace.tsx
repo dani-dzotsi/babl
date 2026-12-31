@@ -114,7 +114,7 @@ export default function EditorWorkspace({
     content: initialDoc.content,
     editorProps: {
       attributes: {
-        class: 'babel-editor',
+        class: 'babl-editor',
         role: 'textbox',
         'aria-multiline': 'true',
         'aria-label': 'Document body',

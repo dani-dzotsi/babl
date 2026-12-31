@@ -115,7 +115,7 @@ export function createEditorExtensions(
     Image.configure({
       allowBase64: true,
       HTMLAttributes: {
-        class: 'babel-image',
+        class: 'babl-image',
       },
     }),
     Table.configure({
