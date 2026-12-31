@@ -1,6 +1,6 @@
-# Babel — Project Engineering Rules (`GEMINI.md`)
+# babl — Project Engineering Rules (`GEMINI.md`)
 
-This repository is **Babel**, a **production-level web-based document editor** (MS Word / Google Docs class)—**not a prototype**. Every change, review, and design decision must meet production engineering standards.
+This repository is **babl**, a **production-level web-based document editor** (MS Word / Google Docs class)—**not a prototype**. Every change, review, and design decision must meet production engineering standards.
 
 ## 1. Planning-First Workflow
 
