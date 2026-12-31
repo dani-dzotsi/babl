@@ -1,0 +1,166 @@
+.babel-editor {
+  outline: none;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-page);
+  min-height: calc(var(--page-min-height) - var(--page-padding) * 2);
+}
+
+.babel-editor p {
+  margin: 0 0 0.75em;
+}
+
+.babel-editor h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+  letter-spacing: -0.02em;
+}
+
+.babel-editor h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 1.2em 0 0.45em;
+}
+
+.babel-editor h3 {
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 1em 0 0.4em;
+}
+
+.babel-editor ul,
+.babel-editor ol {
+  padding-left: 1.5rem;
+  margin: 0 0 0.8em;
+}
+
+.babel-editor li > p {
+  margin: 0.2em 0;
+}
+
+.babel-editor ul[data-type='taskList'] {
+  list-style: none;
+  padding-left: 0;
+}
+
+.babel-editor ul[data-type='taskList'] li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0.3em 0;
+}
+
+.babel-editor ul[data-type='taskList'] li > label {
+  margin-top: 3px;
+  user-select: none;
+}
+
+.babel-editor ul[data-type='taskList'] li > div {
+  flex: 1;
+}
+
+.babel-editor blockquote {
+  border-left: 3px solid #9ca3af;
+  margin: 1em 0;
+  padding: 2px 0 2px 16px;
+  color: #4b5563;
+}
+
+.babel-editor code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: #f3f4f6;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.babel-editor pre {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  background: #111827;
+  color: #f9fafb;
+  padding: 14px 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+.babel-editor pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.babel-editor hr {
+  border: none;
+  border-top: 1px solid #d1d5db;
+  margin: 1.5em 0;
+}
+
+.babel-editor a {
+  color: #2563eb;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.babel-editor img.babel-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+  margin: 1em 0;
+}
+
+.babel-editor table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  margin: 1em 0;
+  overflow: hidden;
+}
+
+.babel-editor th,
+.babel-editor td {
+  border: 1px solid #d1d5db;
+  padding: 8px 10px;
+  vertical-align: top;
+  position: relative;
+  min-width: 60px;
+}
+
+.babel-editor th {
+  background: #f3f4f6;
+  font-weight: 600;
+  text-align: left;
+}
+
+.babel-editor .selectedCell::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(37, 99, 235, 0.14);
+  pointer-events: none;
+}
+
+.babel-editor .column-resize-handle {
+  position: absolute;
+  right: -2px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #2563eb;
+  pointer-events: none;
+}
+
+.babel-editor p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #9ca3af;
+  pointer-events: none;
+  height: 0;
+}
