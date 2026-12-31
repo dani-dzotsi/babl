@@ -11,7 +11,6 @@ export default defineConfig({
           tiptap: [
             '@tiptap/core',
             '@tiptap/react',
-            '@tiptap/pm',
             '@tiptap/starter-kit',
           ],
         },
